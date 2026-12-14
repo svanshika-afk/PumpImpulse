@@ -1,0 +1,18 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# PlatformIO local core & build artifacts
+.pio_core/
+**/.pio/
+
+# Large MIMII raw audio & processed numpy arrays (reproducible via download_data.py + preprocess.py)
+pumppulse/data/raw/
+pumppulse/data/processed/
+*.wav
+*.zip
+*.npy
+*.npz
+*.pdf

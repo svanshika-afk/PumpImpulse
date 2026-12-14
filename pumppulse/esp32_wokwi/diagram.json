@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "PumpPulse TinyML",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led", "id": "led_green", "top": -40, "left": 180, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "led_red", "top": 20, "left": 180, "attrs": { "color": "red" } },
+    { "type": "wokwi-buzzer", "id": "buzzer", "top": 90, "left": 180, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:D25", "led_green:A", "green", [ "h0" ] ],
+    [ "esp:GND.1", "led_green:C", "black", [ "h0" ] ],
+    [ "esp:D26", "led_red:A", "red", [ "h0" ] ],
+    [ "esp:GND.1", "led_red:C", "black", [ "h0" ] ],
+    [ "esp:D27", "buzzer:1", "orange", [ "h0" ] ],
+    [ "esp:GND.1", "buzzer:2", "black", [ "h0" ] ]
+  ]
+}

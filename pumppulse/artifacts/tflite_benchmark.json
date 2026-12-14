@@ -1,0 +1,26 @@
+{
+  "fp32": {
+    "file": "pumppulse_fp32.tflite",
+    "size_kb": 19.36,
+    "roc_auc": 0.6032,
+    "f1": 0.6393,
+    "accuracy": 0.5083,
+    "latency_ms_per_patch": 0.296,
+    "input_scale": 0.0,
+    "input_zp": 0,
+    "output_scale": 0.0,
+    "output_zp": 0
+  },
+  "int8": {
+    "file": "pumppulse_int8.tflite",
+    "size_kb": 10.62,
+    "roc_auc": 0.6067,
+    "f1": 0.6389,
+    "accuracy": 0.5064,
+    "latency_ms_per_patch": 0.295,
+    "input_scale": 0.02290923334658146,
+    "input_zp": 23,
+    "output_scale": 0.021760808303952217,
+    "output_zp": 24
+  }
+}
